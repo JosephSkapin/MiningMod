@@ -1,0 +1,20 @@
+{
+    "Group": "HytaleModding",
+    "Name": "ImprovedMining",
+    "Version": "0.1",
+    "Description": "Trying to improve mining",
+    "Authors": [
+        {
+            "Name": "Joseph Skapin",
+            "Email": "joskapin@gmail.com",
+            "Url": "https://your-website.com"
+        }
+    ],
+    "Website": "https://your-plugin-website.com",
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "ServerVersion": "*",
+    "Main": "dev.hytalemodding.ExamplePlugin"
+}
